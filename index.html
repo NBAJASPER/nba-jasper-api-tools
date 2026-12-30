@@ -20,7 +20,7 @@
 <div class="card"><h2>IP Address</h2><button onclick="ip()">Show my IP</button><div class="out" id="ipout"></div></div>
 <div class="card"><h2>Age Calculator</h2><input id="dob" type="date"><button onclick="age()">Calculate</button><div class="out" id="ageout"></div></div>
 <div class="card"><h2>Random Joke</h2><button onclick="joke()">Get joke</button><div class="out" id="jokeout"></div></div>
-</section></main><script>
+<div class="card"><h2>Telegram & Discord Bots</h2><p>Need a bot for your community? NBA JASPER TECH can create basic WhatsApp, Telegram and Discord bots for commands, auto-replies and community automation.</p><p><a href="https://wa.me/2347055196475">Ask on WhatsApp</a></p></div></section></main><script>
 const $=id=>document.getElementById(id);
 function qr(){const t=$('qrtext').value.trim();if(!t)return;$('qrout').innerHTML='<img alt="QR code" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(t)+'">'}
 async function translateText(){const t=$('trtext').value.trim();if(!t)return;$('trout').textContent='Translating...';try{const r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(t)+'&langpair=en|'+$('trlang').value);const j=await r.json();$('trout').textContent=j.responseData.translatedText}catch(e){$('trout').textContent='Translation failed, try again.'}}
